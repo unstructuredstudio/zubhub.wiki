@@ -1,0 +1,16 @@
+# Feature Roadmap and Ideas - 2022
+
+## Notifications
+1. **Notifications System:** Send Whatsapp Message/email/Webapp/Mobile app notification  for each clap, view and comment, password reset or any other event that is relevant for the user. New notifications show a green dot on the avatar. They are also shown as floating green notifications (eg. ones we see when new project is created)
+2. **Notification List:** Web and mobile apps also get a notification center where the last 15 notifications are saved. Users can reach this by clicking on Avatar and clicking “Notifications” from the menu. Accessing the center clears the unread notifications indicator (green dot)
+
+## User Roles
+Define a new user role “moderator” that can be assigned by a staff member from the backend. Moderator role can moderate comments, edit projects (description, images etc).
+
+## Projects
+1. **Draft mode:** A new project when created is automatically saved in draft mode. If the user does not click “Publish” then the project just gets saved and is shown in the user’s profile with a “draft” tag. All the content in the project (video, description text etc.) gets saved. 
+2. **Recommended projects:** Recommended projects are shown when a user submits their projects. “More Like this” section on each project page which allows users to explore similar projects.
+3. **Video Compression:** On the fly video compression should be done to allow users to upload large videos easily. Temporarily allow limit to be increased when needed
+4. **Social Share Buttons on ZubHub Projects:** When users share, they also get a dynamic feature image of the project with image, short description, title and creator (just like Github)
+5. **Tags and Categories Restructure:** Tags and categories both in the project form feels like we are asking for the same thing twice. Improve tags such that anyone can pick from an existing list of tags and propose new ones. An idea is to use categories as breadcrumbs based navigation and remove them from project headings
+
