@@ -1,15 +1,14 @@
-:information_source: `This page lists the Features and Ideas that are being planned for implementation in 2022.`
+# Feature Roadmap & Ideas 2022
+> :information_source: This page lists the Features and Ideas that are being planned for implementation in 2022. These are subject to change as per community discussion and feedback. They have been classified according to individual systems and components either already used in ZubHub or those that could possibly be added to the project. 
 
-These are subject to change as per community discussion and feedback. These have been classified according to individual systems and component either already used in ZubHub or those that  could possibly be added to the project. 
-
-## Notifications
+### Notifications
 1. **Notifications System:** Send Whatsapp Message/email/Webapp/Mobile app notification  for each clap, view and comment, password reset or any other event that is relevant for the user. New notifications show a green dot on the avatar. They are also shown as floating green notifications (eg. ones we see when new project is created)
 2. **Notification List:** Web and mobile apps also get a notification center where the last 15 notifications are saved. Users can reach this by clicking on Avatar and clicking “Notifications” from the menu. Accessing the center clears the unread notifications indicator (green dot)
 
-## User Roles
-Define a new user role “moderator” that can be assigned by a staff member from the backend. Moderator role can moderate comments, edit projects (description, images etc).
+### User Roles
+1. Define a new user role “moderator” that can be assigned by a staff member from the backend. Moderator role can moderate comments, edit projects (description, images etc).
 
-## Projects
+### Projects
 1. **Draft mode:** A new project when created is automatically saved in draft mode. If the user does not click “Publish” then the project just gets saved and is shown in the user’s profile with a “draft” tag. All the content in the project (video, description text etc.) gets saved. 
 2. **Recommended projects:** Recommended projects are shown when a user submits their projects. “More Like this” section on each project page which allows users to explore similar projects.
 3. **Video Compression:** On the fly video compression should be done to allow users to upload large videos easily. Temporarily allow limit to be increased when needed
