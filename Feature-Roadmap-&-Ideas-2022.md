@@ -1,4 +1,3 @@
-# Feature Roadmap & Ideas 2022
 > :information_source: This page lists the Features and Ideas that are being planned for implementation in 2022. These are subject to change as per community discussion and feedback. They have been classified according to individual systems and components either already used in ZubHub or those that could possibly be added to the project. 
 
 ### Notifications
