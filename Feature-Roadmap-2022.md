@@ -1,4 +1,6 @@
-# Feature Roadmap and Ideas - 2022
+:information_source: `This page lists the Features and Ideas that are being planned for implementation in 2022.`
+
+These are subject to change as per community discussion and feedback. These have been classified according to individual systems and component either already used in ZubHub or those that  could possibly be added to the project. 
 
 ## Notifications
 1. **Notifications System:** Send Whatsapp Message/email/Webapp/Mobile app notification  for each clap, view and comment, password reset or any other event that is relevant for the user. New notifications show a green dot on the avatar. They are also shown as floating green notifications (eg. ones we see when new project is created)
