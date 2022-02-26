@@ -1,5 +1,25 @@
 > :information_source: This page lists the Features and Ideas that are being planned for implementation in 2022. These are subject to change as per community discussion and feedback. They have been classified according to individual systems and components either already used in ZubHub or those that could possibly be added to the project. 
 
+# Table of Contents
+* [Google Summer of Code 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#google-summer-of-code-2022)
+  * [Project Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#project-ideas)
+  * [FAQs](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#faqs)
+* [Detailed Feature Roadmap 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#detailed-feature-roadmap-2022)
+
+# Google Summer of Code 2022
+## Project Ideas
+
+### 1. User Profile Enhancement
+Currently, each user gets their own public profile when they create an account. Here is an [example](https://zubhub.unstructured.studio/creators/suchakra). The public profile currently consists of basic description of the user, a count of followers, a showcase of projects and a public comments "wall". We wish to enhance the user profile by adding a few more features such as **engagement stats** and **public badges** that the users can showcase. This feature will enhance a young creator's public profile and boost their confidence. A good showcase acts as a feedback loop where they would want to engage in more creative projects with their peers and show their profile with more confidence to their teachers/educators. 
+
+:information_source: **`More info:`** This feature is currently on the feature roadmap in Section [11. User Profiles](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#11-user-profiles)  
+:hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL      
+:teacher: **`Possible Mentors:`** Ndibe Raymond Olisaemeka  
+:timer_clock: **`Expected Project Duration:`**  350 hrs  
+:star: **`Difficulty Rating:`** Medium  
+
+# Detailed Feature Roadmap 2022
+
 ## 1. Notifications
 
 ### 1.1 Notifications System 
