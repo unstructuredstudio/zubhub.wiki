@@ -8,7 +8,7 @@
 
 # Google Summer of Code 2022
 ## Project Ideas
-
+> :information_source: This list is indicative. Feel free to suggest and add more ideas :tada:  
 ### 1. User Profile Enhancement
 Currently, each user gets their own public profile when they create an account. Here is an [example](https://zubhub.unstructured.studio/creators/suchakra). The public profile currently consists of basic description of the user, a count of followers, a showcase of projects and a public comments "wall". We wish to enhance the user profile by adding a few more features such as **engagement stats** and **public badges** that the users can showcase. This feature will enhance a young creator's public profile and boost their confidence. A good showcase acts as a feedback loop where they would want to engage in more creative projects with their peers and show their profile with more confidence to their teachers/educators. 
 
@@ -26,6 +26,15 @@ On popular demand from the kids that Unstructured Studio works with, a mobile ap
 :teacher: **`Possible Mentors:`** Suchakra Sharma (Code/Design), Srishti Sethi (Code), Chaitanya Kamtham (Code)  
 :timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Hard  
+
+### 3. Activities Integration
+Based on feedback from educators and our advisors, a critical feature we are planning now is integration of creative activities within the main ZubHub web app. This would keep the users engaged and also allow educators to create freely and openly available creative content. In case ZubHub is hosted by an educational org, the facilitators and activity creators in the org can easily create and share hands-on activity content with kids. The complete activity system will allow creation, deletion and management of new activities with style and headings very similar to [Kriti Activities](https://kriti.unstructured.studio).
+
+:information_source: **`More info:`** This feature is currently on the feature roadmap in Section [7. Activity Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#7-activity-ideas)  
+:hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL     
+:teacher: **`Possible Mentors:`** Srishti Sethi (Design), Chaitanya Kamtham (Code), Ndibe Raymond Olisaemeka (Code)  
+:timer_clock: **`Expected Project Duration:`**  350 hrs  
+:star: **`Difficulty Rating:`** Easy  
 
 # Detailed Feature Roadmap 2022
 
