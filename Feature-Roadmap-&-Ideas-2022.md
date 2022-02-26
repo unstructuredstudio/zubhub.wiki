@@ -14,9 +14,18 @@ Currently, each user gets their own public profile when they create an account. 
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [11. User Profiles](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#11-user-profiles)  
 :hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL      
-:teacher: **`Possible Mentors:`** Ndibe Raymond Olisaemeka  
+:teacher: **`Possible Mentors:`** Ndibe Raymond Olisaemeka (Code), Suchakra Sharma (Design)  
 :timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Medium  
+
+### 2. ZubHub Mobile App
+On popular demand from the kids that Unstructured Studio works with, a mobile app for ZubHub is now being planned. In its initial version, the mobile app would have **all features** that Zubhub currently provides - creation of accounts, projects, uploading videos/images,  comments, discussions etc. The app would use the same ZubHub cloud APIs when the internet is available. In absence of internet, the app should allow creation of projects in draft mode. Users can later upload the projects and content on the ZubHub when they are connected. We want to support Android platform on relatively in-expensive mobile phones
+
+:information_source: **`More info:`** This feature is currently on the feature roadmap in Section [6. ZubHub Mobile App](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#6-zubhub-mobile-app)  
+:hammer_and_wrench: **`Skills Required:`** React Native, Android App Development,     
+:teacher: **`Possible Mentors:`** Suchakra Sharma (Code/Design), Srishti Sethi (Code), Chaitanya Kamtham (Code)  
+:timer_clock: **`Expected Project Duration:`**  350 hrs  
+:star: **`Difficulty Rating:`** Hard  
 
 # Detailed Feature Roadmap 2022
 
