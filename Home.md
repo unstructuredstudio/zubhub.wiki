@@ -1,4 +1,4 @@
-## Hello :wave:
+## Hello and Welcome :wave:
  
 ZubHub is a free web platform that expands access to low-cost creative learning and collaboration opportunities globally to children in underserved communities.
 
