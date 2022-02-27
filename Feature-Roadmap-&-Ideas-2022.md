@@ -33,8 +33,17 @@ Based on feedback from educators and our advisors, a critical feature we are pla
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [7. Activity Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#7-activity-ideas)  
 :hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL     
 :teacher: **`Possible Mentors:`** Srishti Sethi (Design), Chaitanya Kamtham (Code), Ndibe Raymond Olisaemeka (Code)  
-:timer_clock: **`Expected Project Duration:`**  350 hrs  
-:star: **`Difficulty Rating:`** Easy  
+:timer_clock: **`Expected Project Duration:`**  175 hrs  
+:star: **`Difficulty Rating:`** Easy 
+
+## FAQs
+**Q: What technical Skills do I need to work on ZubHub**
+
+A: For ZubHub Web Platform, ReactJS, Python 3+ (Django Framework knowledge is a plus) and Docker. For the upcoming ZubHub Mobile app, knowledge of React Native, packaging of Android applications is valuable. For both of these projects, UI design skills are quite useful as well. Please see individual requirements in the ideas above for more info. 
+
+**Q: Can I suggest some more feature ideas? If yes, how?**
+
+A: We are using Github Discussions to ideate over new features before they are matured and added to this wiki. You can submit an idea by creating a New Discussion [here](https://github.com/unstructuredstudio/zubhub/discussions/new). Make sure you select the Category as "Idea"  
 
 # Detailed Feature Roadmap 2022
 
