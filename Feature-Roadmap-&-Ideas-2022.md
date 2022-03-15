@@ -6,7 +6,7 @@
   * [FAQs](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#faqs)
 * [Detailed Feature Roadmap 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#detailed-feature-roadmap-2022)
 
-# Google Summer of Code & Outreachy 2022
+# Outreachy 2022
 ## Project Ideas
 > :information_source: This list is indicative. Feel free to suggest and add more ideas :tada:  
 ### 1. User Profile Enhancement
