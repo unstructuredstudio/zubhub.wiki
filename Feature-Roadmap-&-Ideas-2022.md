@@ -7,22 +7,20 @@
 
 # Project Ideas
 > :information_source: This list is indicative. Feel free to suggest and add more ideas :tada:  
-## 1. User Profile Enhancement
-Currently, each user gets their own public profile when they create an account. Here is an [example](https://zubhub.unstructured.studio/creators/suchakra). The public profile currently consists of basic description of the user, a count of followers, a showcase of projects and a public comments "wall". We wish to enhance the user profile by adding a few more features such as **engagement stats** and **public badges** that the users can showcase. This feature will enhance a young creator's public profile and boost their confidence. A good showcase acts as a feedback loop where they would want to engage in more creative projects with their peers and show their profile with more confidence to their teachers/educators. 
+## 1. Make enhancements to user profiles
+Currently, each user gets their own public profile when they create an account. Here is an example. The public profile currently consists of a basic description of the user, a count of followers, a showcase of projects, and a public comment wall. We wish to enhance the user profile page by adding more engagement features such as statistics (e.g., graph of total projects and views received over time.) and badges (e.g., "project of the week" that the users can showcase. This feature will improve a young creator's public profile and boost their confidence. A good showcase acts as a feedback loop where they would want to engage in more creative projects with their peers and show their profile with more confidence to their teachers. 
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [11. User Profiles](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#11-user-profiles)  
 :hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL      
 :teacher: **`Possible Mentors:`** Ndibe Raymond Olisaemeka (Code), Suchakra Sharma (Design)  
-:timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Medium  
 
-## 2. ZubHub Mobile App
-On popular demand from the kids that Unstructured Studio works with, a mobile app for ZubHub is now being planned. In its initial version, the mobile app would have **all features** that Zubhub currently provides - creation of accounts, projects, uploading videos/images,  comments, discussions etc. The app would use the same ZubHub cloud APIs when the internet is available. In absence of internet, the app should allow creation of projects in draft mode. Users can later upload the projects and content on the ZubHub when they are connected. We want to support Android platform on relatively in-expensive mobile phones
+## 2. Develop a mobile app for ZubHub
+On popular demand from the children that Unstructured Studio works with, we are planning the development of a mobile app for ZubHub. The app will have all features that Zubhub currently provides in its initial version - setting up accounts, uploading projects, creator portfolios, discussion-based collaboration, etc. The app would use the same ZubHub APIs when the internet is available. In the absence of the internet, the app should allow the creation of projects in draft mode and upload it when they have access to the internet. We want the app to work on in-expensive android devices.
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [6. ZubHub Mobile App](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#6-zubhub-mobile-app)  
 :hammer_and_wrench: **`Skills Required:`** React Native, Android App Development,     
 :teacher: **`Possible Mentors:`** Suchakra Sharma (Code/Design), Srishti Sethi (Code), Chaitanya Kamtham (Code)  
-:timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Hard  
 
 ## 3. Allow creation of learning activities on ZubHub web app
