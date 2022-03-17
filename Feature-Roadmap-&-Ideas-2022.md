@@ -1,15 +1,13 @@
 > :information_source: This page lists the Features and Ideas that are being planned for implementation in 2022. These are subject to change as per community discussion and feedback. They have been classified according to individual systems and components either already used in ZubHub or those that could possibly be added to the project. 
 
 # Table of Contents
-* [Google Summer of Code & Outreachy 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#google-summer-of-code--outreachy-2022)
-  * [Project Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#project-ideas)
-  * [FAQs](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#faqs)
+* [Project Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#google-summer-of-code--outreachy-2022)
 * [Detailed Feature Roadmap 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#detailed-feature-roadmap-2022)
+* [FAQs](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#faqs)
 
-# Google Summer of Code & Outreachy 2022
-## Project Ideas
+# Project Ideas
 > :information_source: This list is indicative. Feel free to suggest and add more ideas :tada:  
-### 1. User Profile Enhancement
+## 1. User Profile Enhancement
 Currently, each user gets their own public profile when they create an account. Here is an [example](https://zubhub.unstructured.studio/creators/suchakra). The public profile currently consists of basic description of the user, a count of followers, a showcase of projects and a public comments "wall". We wish to enhance the user profile by adding a few more features such as **engagement stats** and **public badges** that the users can showcase. This feature will enhance a young creator's public profile and boost their confidence. A good showcase acts as a feedback loop where they would want to engage in more creative projects with their peers and show their profile with more confidence to their teachers/educators. 
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [11. User Profiles](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#11-user-profiles)  
@@ -18,7 +16,7 @@ Currently, each user gets their own public profile when they create an account. 
 :timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Medium  
 
-### 2. ZubHub Mobile App
+## 2. ZubHub Mobile App
 On popular demand from the kids that Unstructured Studio works with, a mobile app for ZubHub is now being planned. In its initial version, the mobile app would have **all features** that Zubhub currently provides - creation of accounts, projects, uploading videos/images,  comments, discussions etc. The app would use the same ZubHub cloud APIs when the internet is available. In absence of internet, the app should allow creation of projects in draft mode. Users can later upload the projects and content on the ZubHub when they are connected. We want to support Android platform on relatively in-expensive mobile phones
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [6. ZubHub Mobile App](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#6-zubhub-mobile-app)  
@@ -27,13 +25,12 @@ On popular demand from the kids that Unstructured Studio works with, a mobile ap
 :timer_clock: **`Expected Project Duration:`**  350 hrs  
 :star: **`Difficulty Rating:`** Hard  
 
-### 3. Activities Integration
-Based on feedback from educators and our advisors, a critical feature we are planning now is integration of creative activities within the main ZubHub web app. This would keep the users engaged and also allow educators to create freely and openly available creative content. In case ZubHub is hosted by an educational org, the facilitators and activity creators in the org can easily create and share hands-on activity content with kids. The complete activity system will allow creation, deletion and management of new activities with style and headings very similar to [Kriti Activities](https://kriti.unstructured.studio).
+## 3. Allow creation of learning activities on ZubHub web app
+Based on feedback from educators, a critical feature we are planning on is to allow the creation of learning activities on ZubHub web app. Currently, the learners and educators browse the activity on a different website, hosted by Unstructured Studio "http://kriti.unstructured.studio," which is based on Ghost, a blogging platform solely administered by Unstructured Studio team members. This new feature will allow users to engage with the activities directly on ZubHub and educators to upload/manage their ideas on the web app for free use globally. This feature will also be beneficial if educational organizations want to host a custom installation of ZubHub and build a community around their own content. We want the feature to support content creation in a similar format as on the "Kriti website." (e.g., https://kriti.unstructured.studio/messaging-station/).
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [7. Activity Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#7-activity-ideas)  
 :hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL     
 :teacher: **`Possible Mentors:`** Srishti Sethi (Design), Chaitanya Kamtham (Code), Ndibe Raymond Olisaemeka (Code)  
-:timer_clock: **`Expected Project Duration:`**  175 hrs  
 :star: **`Difficulty Rating:`** Easy 
 
 ## FAQs
