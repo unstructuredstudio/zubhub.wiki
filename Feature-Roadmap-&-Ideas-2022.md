@@ -1,7 +1,7 @@
 > :information_source: This page lists the Features and Ideas that are being planned for implementation in 2022. These are subject to change as per community discussion and feedback. They have been classified according to individual systems and components either already used in ZubHub or those that could possibly be added to the project. 
 
 # Table of Contents
-* [Project Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#google-summer-of-code--outreachy-2022)
+* [Project Ideas](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#Project-Ideas)
 * [Detailed Feature Roadmap 2022](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#detailed-feature-roadmap-2022)
 * [FAQs](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#faqs)
 
