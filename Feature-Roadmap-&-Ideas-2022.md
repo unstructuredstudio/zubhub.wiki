@@ -12,7 +12,7 @@ Currently, each user gets their own public profile when they create an account. 
 
 :information_source: **`More info:`** This feature is currently on the feature roadmap in Section [11. User Profiles](https://github.com/unstructuredstudio/zubhub/wiki/Feature-Roadmap-&-Ideas-2022#11-user-profiles)  
 :hammer_and_wrench: **`Skills Required:`** ReactJS, Python, PostgreSQL      
-:teacher: **`Possible Mentors:`** Ndibe Raymond Olisaemeka (Code), Suchakra Sharma (Design)  
+:teacher: **`Possible Mentors:`** Siddhesh Suthar (Code), Richa Rupela (Code), Suchakra Sharma (Design)  
 :star: **`Difficulty Rating:`** Medium  
 
 ## 2. Develop a mobile app for ZubHub
